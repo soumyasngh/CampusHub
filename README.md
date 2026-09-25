@@ -4,7 +4,7 @@ CampusHub is a student productivity platform that brings academic resources, cam
 
 ## Live Demo
 
-https://campus-hub-omega-lvory.vercel.app
+https://campus-hub-omega-ivory.vercel.app/
 
 ## Features
 
